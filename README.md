@@ -14,7 +14,7 @@ A 3D-printable enclosure for FDM printing – fully tested, including 3D-printed
 
 ## Interior
 
-The interior contains several bosses for brass threaded heat-set inserts, for mounting components, modules, or a DIN rail. In addition, cable holders can be mounted along the edges.
+The interior contains several bosses for brass threaded heat-set inserts, for mounting components, modules, or a DIN rail (TS35, 235 mm long – space for up to 13 standard modules of 18 mm width). In addition, cable holders can be mounted along the edges.
 
 ![Interior](case_inside.png)
 
