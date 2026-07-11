@@ -1,33 +1,38 @@
 # basic_dinrail_case
 
-Ein 3D-druckbares Gehäuse für den FDM-Druck – vollständig getestet, inklusive 3D-gedruckter Verschraubungen. Das Gehäuse ist modular aufgebaut, sodass sich die Seitenteile einfach anpassen lassen, z. B. für Kabeldurchführungen, Displays oder andere Zwecke.
+A 3D-printable enclosure for FDM printing – fully tested, including 3D-printed screw fittings. The enclosure has a modular design, so the side panels can easily be adapted, e.g. for cable glands, displays, or other purposes.
 
-![Gehäuse](small_case.png)
+![Side view](case_side.png)
 
-## Abmessungen
+## Dimensions
 
-| Maß | Wert |
+| Measurement | Value |
 | --- | --- |
-| Außenabmessungen | 250 mm × 210 mm |
-| Nutzbarer Innenraum | 237 mm × 147 mm × 85 mm |
-| Befestigung | 4 Schraublöcher (Ø 6,4 mm), eines an jeder Ecke |
+| Outer dimensions | 250 mm × 210 mm |
+| Usable interior space | 237 mm × 147 mm × 85 mm |
+| Mounting | 4 screw holes (Ø 6.4 mm), one at each corner |
 
-## Innenraum
+## Interior
 
-Im Innenraum befinden sich mehrere Sockel für Messing-Gewindeschmelzeinsätze zur Befestigung von Bauteilen, Modulen oder einer DIN-Hutschiene. An den Rändern können zusätzlich Halterungen für Kabel montiert werden.
+The interior contains several bosses for brass threaded heat-set inserts, for mounting components, modules, or a DIN rail. In addition, cable holders can be mounted along the edges.
 
-![Innenraum](case_inside.png)
+![Interior](case_inside.png)
 
-## Aufbau
+## Design
 
-Das Gehäuse besteht aus:
+The enclosure consists of:
 
-- **4 Eckmodulen**
-- **4 Seitenplatten** (2 lange und 2 kürzere), die in Aussparungen eingesteckt werden
-- **1 Gehäusedeckel**, der ebenfalls in eine seitliche Aussparung eingesteckt und mit 4 3D-druckbaren Schrauben befestigt wird
+- **4 corner modules**
+- **4 side panels** (2 long and 2 shorter ones) that slide into recesses
+- **1 lid** that also slides into a side recess and is fastened with 4 3D-printable screws
 
-Die Schrauben können liegend (versetzt) gedruckt werden und halten der Belastung beim Anschrauben stand.
+The screws can be printed lying flat (offset) and withstand the load when being tightened.
 
-![Seitenansicht](case_side.png)
-![Draufsicht](case_up.png)
-![Kabeldurchführung](empty_conduit_fitting.png)
+![Top view](case_up.png)
+![Cable gland](empty_conduit_fitting.png)
+
+## Small junction box
+
+The small enclosure serves solely as a junction box for extending or branching cables.
+
+![Small junction box](small_case.png)
